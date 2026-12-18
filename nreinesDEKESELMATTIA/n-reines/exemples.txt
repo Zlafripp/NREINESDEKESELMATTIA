@@ -1,0 +1,33 @@
+$ python reines.py
+Entrez le nombre de reines : 4
+Solution pour n = 4 (SAT)
+. . R .
+R . . .
+. . . R
+. R . .
+
+$ python reines.py
+Entrez le nombre de reines : 8
+Solution pour n = 8 (SAT)
+. . R . . . . .
+. . . . . R . .
+. . . R . . . .
+. R . . . . . .
+. . . . . . . R
+. . . . R . . .
+. . . . . . R .
+R . . . . . . .
+
+$ python reines.py
+Entrez le nombre de reines : 1
+Solution pour n = 1 (SAT)
+R
+
+$ python reines.py
+Entrez le nombre de reines : 2
+Aucune solution pour n = 2 (UNSAT).
+
+$ python reines.py
+Entrez le nombre de reines : 3
+Aucune solution pour n = 3 (UNSAT).
+
